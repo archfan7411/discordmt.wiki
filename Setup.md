@@ -36,4 +36,4 @@ discord.text_color = #a7a7a7
 
 - Logins persist while the relay is up; users do not need to relogin after the Minetest server alone restarts.
 - The relay must be up while running a Minetest server with `discordmt` enabled; otherwise HTTP errors will be thrown.
-- Running two Minetest servers connecting to a single relay, or multiple relays connected to a single bot, will work unexpectedly and is **not** recommended. You should run a separate relay and bot for each Minetest server.
+- Running two Minetest servers connecting to a single relay, or multiple relays connected to a single bot, will work unexpectedly and is not recommended. You should run a separate relay and bot for each Minetest server.

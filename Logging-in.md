@@ -21,4 +21,4 @@ The login can fail for a number of reasons, including:
 - The user does not exist.
 - The auth data is corrupted, or a mod is overriding the API's auth functions incorrectly.
 
-If the login succeeds, the Discord user will be logged in as the Minetest user and can run commands as them. Users cannot log in as more than one user at once, and subsequent logins will overwrite the previous ones.
+If the login succeeds, the Discord user will be logged in as the Minetest user and can run commands as them. Users cannot log in as more than one user at once, and a user's subsequent logins will overwrite their previous ones.

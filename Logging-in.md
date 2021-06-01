@@ -10,7 +10,7 @@ If the user runs `!login` anywhere *other* than DMs, the bot will respond with t
 This message will be automatically deleted.
 ```
 
-If the user runs `!login` correctly in DMs with the bot, the login request is added to the queue and processed on the next server request. Optimally, the entire process should take less than 300 ms.
+If the user runs `!login` correctly in DMs with the bot, the login request is added to the queue and processed on the next server request. If the server is down when the login request is sent, the login request will still be added to the queue and processed once the server returns.
 
 - **Important:** Multiple Discord users can be logged in as the same Minetest user. The only way to clear logins is to restart the relay.
 
